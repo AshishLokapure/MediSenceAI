@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+ml_service/venv/
+.env
+.env.*
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend Build
+dist/
+build/
+
+# AI / ML Model Files
+*.h5
+*.pth
+*.pt
+*.keras
+*.ckpt
+*.sav
+*.joblib
+*.pkl
+models/
+ml_service/models/
+
+# Dataset Files
+datasets/
+data/
+*.csv
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.pdf
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary Files
+*.swp
+*.swo
+*~
+
+# Coverage
+.coverage
+htmlcov/

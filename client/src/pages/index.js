@@ -1,0 +1,12 @@
+export { Home } from './Home';
+export { Login } from './Login';
+export { Signup } from './Signup';
+export { PatientDashboard } from './PatientDashboard';
+export { AIDiagnostic } from './AIDiagnostic';
+export { RiskAnalyzer } from './RiskAnalyzer';
+export { MediBot } from './MediBot';
+export { HealthRecords } from './HealthRecords';
+export { AdminDashboard } from './AdminDashboard';
+export { MedicineFinder } from './MedicineFinder';
+export { DietExercisePlanner } from './DietExercisePlanner';
+export { PharmacyDashboard } from './PharmacyDashboard';
